@@ -3,7 +3,7 @@
 
 package:
   name: r-batchtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 45a2387079f83ff3a2bb57f9518f345dee1c0a22e5a4ac716e69af7fb3198f91
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
